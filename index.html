@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="pomodoro-container">
+        <h1 class="title">Pomodoro</h1>
+        <div class="timer-wrapper">
+            <svg class="progress-ring" width="300" height="300">
+                <circle class="progress-ring__background" stroke="rgba(255, 255, 255, 0.1)" stroke-width="12"
+                    fill="transparent" r="130" cx="150" cy="150" />
+                <circle class="progress-ring__circle" stroke="#00f3ff" stroke-width="12" fill="transparent" r="130"
+                    cx="150" cy="150" />
+            </svg>
+            <div class="time-display" id="time-display">25:00</div>
+        </div>
+        <div class="input-group">
+            <input type="number" id="time-input" min="1" max="120" value="25">
+            <label for="time-input">minutes</label>
+        </div>
+        <div class="controls">
+            <button class="btn" id="start-btn">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8 5V19L19 12L8 5Z" fill="currentColor" />
+                </svg>
+                Start
+            </button>
+            <button class="btn" id="pause-btn">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M6 5H10V19H6V5ZM14 5H18V19H14V5Z" fill="currentColor" />
+                </svg>
+                Pause
+            </button>
+            <button class="btn btn-secondary" id="reset-btn">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M12 4C16.4183 4 20 7.58172 20 12C20 16.4183 16.4183 20 12 20C7.58172 20 4 16.4183 4 12C4 9.07185 5.56811 6.50808 8 5.17647V7.17647C6.44426 8.35851 5.5 10.0838 5.5 12C5.5 15.5899 8.41015 18.5 12 18.5C15.5899 18.5 18.5 15.5899 18.5 12C18.5 8.41015 15.5899 5.5 12 5.5V8L8 4L12 0V2.5C17.2467 2.5 21.5 6.75329 21.5 12C21.5 17.2467 17.2467 21.5 12 21.5C6.75329 21.5 2.5 17.2467 2.5 12C2.5 8.1691 4.77421 4.88562 8 3.32353V5.17647C8 5.17647 8 5V5.17647Z"
+                        fill="currentColor" />
+                </svg>
+                Reset
+            </button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
